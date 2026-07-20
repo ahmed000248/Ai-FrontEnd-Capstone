@@ -1,92 +1,37 @@
-# Frontend AI Capstone
+# RentEase — Frontend AI Capstone
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Next.js](https://img.shields.io/badge/Next.js-15-black)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-61DAFB)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38B2AC)](https://tailwindcss.com/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-Planned-3178C6)](https://www.typescriptlang.org/)
 
-Capstone project for the **FlyRank Frontend AI Engineering Internship**. This repository demonstrates modern frontend development practices with AI-assisted workflows, built on a production-ready React and Next.js stack.
+RentEase is a modern rental property platform being developed as the capstone project for the **FlyRank Frontend AI Engineering Internship**.
 
-## Overview
+The project will help tenants discover rental properties and allow property owners to manage listings through a responsive, accessible, and user-friendly interface. It is being built incrementally using an AI-assisted development workflow based on planning, clear specifications, verification, testing, and code review.
 
-This project serves as the culminating assignment for the FlyRank Frontend AI Engineering Internship. It focuses on building a polished, performant web application using contemporary frontend tooling while leveraging AI to accelerate development, improve code quality, and explore new interaction patterns.
+## Project Overview
 
-**Status:** In development — application scaffolding in progress.
+RentEase is designed for two primary user roles:
 
-## Features
+- **Tenants**, who can search for rental properties, view property details, save favorites, and contact property owners.
+- **Property owners**, who can manage their listings and respond to tenant inquiries.
 
-Planned capabilities for this capstone:
+The project is being rebuilt from the beginning as part of the internship so that each feature can be planned, reviewed, tested, and understood before the next one is added.
 
-- [ ] Responsive, accessible UI built with React and Tailwind CSS
-- [ ] Server-side rendering and routing with Next.js App Router
-- [ ] AI-assisted development workflows and integrations
-- [ ] Production deployment with optimized build pipeline
+**Current status:** Initial project setup and authentication interface development.
 
-## Tech Stack
+## Current Assignment
 
-| Technology    | Purpose                                      |
-| ------------- | -------------------------------------------- |
-| **Next.js**   | React framework — routing, SSR, and API routes |
-| **React**     | Component-based UI library                   |
-| **Tailwind CSS** | Utility-first styling and design system  |
-| **TypeScript** | Type-safe development (planned)            |
+The current internship assignment compares two AI-assisted development workflows by building the same login page twice.
 
-## Getting Started
+### Round One
 
-### Prerequisites
+A login page is generated using a single vague prompt with minimal context.
 
-- [Node.js](https://nodejs.org/) 18 or later
-- npm, pnpm, or yarn
+### Round Two
 
-### Installation
+The same login page is generated using a structured workflow:
 
-```bash
-git clone https://github.com/ahmed000248/Ai-FrontEnd-Capstone.git
-cd Ai-FrontEnd-Capstone
-npm install
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) in your browser to view the application.
-
-> **Note:** Setup instructions will be fully validated once the Next.js application is initialized. The commands above reflect the intended project structure.
-
-## Project Structure
-
-```
-├── app/              # Next.js App Router pages and layouts
-├── components/       # Reusable UI components
-├── lib/              # Utilities and shared logic
-├── public/           # Static assets
-├── styles/           # Global styles and Tailwind config
-└── README.md
-```
-
-## Development
-
-| Command         | Description                    |
-| --------------- | ------------------------------ |
-| `npm run dev`   | Start the development server   |
-| `npm run build` | Create a production build      |
-| `npm run start` | Serve the production build     |
-| `npm run lint`  | Run ESLint across the codebase |
-
-## Roadmap
-
-- [x] Initialize repository and project documentation
-- [ ] Scaffold Next.js application with Tailwind CSS
-- [ ] Implement core UI components and layouts
-- [ ] Integrate AI-assisted features
-- [ ] Add tests and CI pipeline
-- [ ] Deploy to production
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
-## Author
-
-**Ahmed Raza** — Frontend AI Engineering Intern @ FlyRank
-
-- GitHub: [@ahmed000248](https://github.com/ahmed000248)
-- Repository: [Ai-FrontEnd-Capstone](https://github.com/ahmed000248/Ai-FrontEnd-Capstone)
+```text
+Explore → Plan → Implement → Test → Review
